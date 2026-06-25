@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FunWithNPUConsole/FunWithNPUConsole.csproj" />
+  <Project Path="FunWithNPUConsole.WinML/FunWithNPUConsole.WinML.csproj" />
+</Solution>
